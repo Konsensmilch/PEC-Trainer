@@ -1,0 +1,26 @@
+# Pakete, Bauergebnisse, Testergebnisse
+node_modules/
+dist/
+_site/
+test-ergebnisse/
+
+# Private Fassung: eigenes Logo und eigene Fälle gehören nicht ins öffentliche Repository
+/privat/
+/faelle/
+
+# Zugangsdaten
+.env
+.env.*
+*.pem
+*.key
+
+# Persönliche Einstellungen von KI-Agenten und Editoren
+CLAUDE.local.md
+.claude/settings.local.json
+.vscode/
+.idea/
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+~$*

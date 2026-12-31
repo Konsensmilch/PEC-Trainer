@@ -1,0 +1,78 @@
+# SPDX-FileCopyrightText: 2026 Alexander Fischer, Malik Dereli, Ali Khan
+# SPDX-License-Identifier: MIT
+name: Fehler melden
+description: Etwas funktioniert nicht oder sieht falsch aus
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Alles hier ist öffentlich. Bitte keine echten Patientendaten und keine Fälle anhängen, die geheim bleiben sollen.
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+      description: Und was hättest du stattdessen erwartet?
+    validations:
+      required: true
+  - type: textarea
+    id: schritte
+    attributes:
+      label: Wie lässt es sich nachstellen?
+      description: Am besten mit dem Testfall, Schritt für Schritt
+      placeholder: |
+        1. Testfall öffnen
+        2. Blickdiagnosen starten
+        3. …
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version der App
+      description: Steht in der App unter „Hilfe“
+      placeholder: 1.1.1
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Firefox
+        - Safari
+        - ein anderer
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Betriebssystem
+      options:
+        - macOS
+        - Windows
+        - Linux
+        - iPad oder Handy
+    validations:
+      required: true
+  - type: dropdown
+    id: woher
+    attributes:
+      label: Welche App?
+      options:
+        - heruntergeladene Datei
+        - Live-Version im Internet
+  - type: textarea
+    id: mehr
+    attributes:
+      label: Bildschirmfoto oder Fehlermeldung
+      description: Mit Beamer? Bitte schreiben, ob der Fehler am Laptop, auf dem Beamer oder auf beiden zu sehen war
+  - type: checkboxes
+    id: daten
+    attributes:
+      label: Datenschutz
+      options:
+        - label: Meine Meldung enthält keine echten Patientendaten.
+          required: true

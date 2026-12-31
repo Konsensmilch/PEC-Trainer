@@ -1,0 +1,20 @@
+# Überall LF, damit „npm run build“ auf jedem Rechner dieselbe Datei ergibt
+* text=auto eol=lf
+
+*.pec binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.woff2 binary
+*.ttf binary
+
+# Frühere Versionen bleiben Byte für Byte erhalten
+test/versionen/** -text
+
+# Erzeugte Dateien: kein Zeilenvergleich, nicht in der Sprachstatistik
+spielmaterial/PEC-App.html linguist-generated -diff
+test/versionen/*.html linguist-generated -diff
+assets/fonts/pdf.json linguist-generated -diff
+LIZENZEN.txt linguist-generated
+package-lock.json linguist-generated -diff

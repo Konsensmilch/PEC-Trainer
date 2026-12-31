@@ -1,0 +1,222 @@
+# SPDX-FileCopyrightText: 2026 Alexander Fischer, Malik Dereli, Ali Khan
+# SPDX-License-Identifier: CC0-1.0
+
+# Urheber und Lizenz aller Dateien, die keinen eigenen Kopf tragen können. Prüfen mit: reuse lint
+# Format: https://reuse.software/spec-3.3/
+version = 1
+
+# Einstellungen und Anleitungen für Werkzeuge
+[[annotations]]
+path = [
+  ".claude/**",
+  ".github/pull_request_template.md",
+  "package.json",
+  "package-lock.json",
+  "projekt.json"
+]
+SPDX-FileCopyrightText = "2026 Alexander Fischer, Malik Dereli, Ali Khan"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+  ".editorconfig",
+  ".gitattributes",
+  ".gitignore",
+  ".prettierignore",
+  ".prettierrc.json"
+]
+SPDX-FileCopyrightText = "2026 Alexander Fischer, Malik Dereli, Ali Khan"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Eigene Texte, Druckvorlagen und Bilder. Fremde Motive auf den Bildschirmfotos nennt docs/bilder/README.md.
+[[annotations]]
+path = [
+  "docs/bilder/*.png",
+  "spielmaterial/dokumente/*.pdf",
+  "test/fall/logo.png",
+  "test/fall/regelkreis.mp4",
+  "assets/normal.json",
+  "assets/test.json"
+]
+SPDX-FileCopyrightText = "2026 Alexander Fischer, Malik Dereli, Ali Khan"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Fertige App: eigener Code und Texte, dazu Schrift, Symbole und Bilder
+[[annotations]]
+path = [
+  "spielmaterial/PEC-App.html",
+  "test/versionen/PEC-App-*.html"
+]
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "2026 Alexander Fischer, Malik Dereli, Ali Khan",
+  "2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)",
+  "2026 Lucide Icons and Contributors",
+  "2013-2026 Cole Bemis",
+  "Urheber der Bilder, siehe LIZENZEN.txt"
+]
+SPDX-License-Identifier = "MIT AND CC-BY-4.0 AND OFL-1.1 AND ISC AND CC-BY-2.0 AND CC-BY-SA-3.0 AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-Gemeinfrei"
+
+# Testfall: eigene Texte und fremde Bilder
+[[annotations]]
+path = [
+  "spielmaterial/faelle/PEC-Testfall.pec",
+  "test/versionen/PEC-Testfall-*.pec"
+]
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "2026 Alexander Fischer, Malik Dereli, Ali Khan",
+  "Urheber der Bilder, siehe LIZENZEN.txt"
+]
+SPDX-License-Identifier = "CC-BY-4.0 AND CC-BY-2.0 AND CC-BY-2.5 AND CC-BY-SA-3.0 AND CC-BY-SA-4.0 AND CC0-1.0 AND LicenseRef-Gemeinfrei"
+
+[[annotations]]
+path = "LIZENZEN.txt"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Alexander Fischer, Malik Dereli, Ali Khan"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Schrift Manrope, für die App verkleinert und als „PEC Sans“ eingebettet
+[[annotations]]
+path = [
+  "assets/fonts/**"
+]
+SPDX-FileCopyrightText = "2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)"
+SPDX-License-Identifier = "OFL-1.1"
+
+# Symbole von Lucide, ein Teil davon stammt aus Feather und steht unter MIT
+[[annotations]]
+path = [
+  "assets/icons/**"
+]
+SPDX-FileCopyrightText = [
+  "2026 Lucide Icons and Contributors",
+  "2013-2026 Cole Bemis"
+]
+SPDX-License-Identifier = "ISC AND MIT"
+
+# Fremde Bilder. Titel, Quelle und Bearbeitung jedes Bildes stehen in assets/normal.json und assets/test.json.
+[[annotations]]
+path = [
+  "assets/bilder/n_thorax.jpg",
+  "assets/bilder/n_hand.jpg",
+  "assets/bilder/n_fuss.jpg",
+  "assets/bilder/n_ctthorax.jpg",
+  "assets/bilder/n_ctabdomen.jpg",
+  "assets/bilder/n_fundus.jpg"
+]
+SPDX-FileCopyrightText = "Mikael Häggström"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "assets/bilder/n_cct.jpg"
+SPDX-FileCopyrightText = "Universitätsklinikum Uppsala, Abteilung für Radiologie"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "assets/bilder/n_mrtkopf.jpg"
+SPDX-FileCopyrightText = "Novaksean"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "assets/bilder/n_ekg.jpg"
+SPDX-FileCopyrightText = "Rodhullandemu"
+SPDX-License-Identifier = "LicenseRef-Gemeinfrei"
+
+[[annotations]]
+path = "assets/bilder/n_ohr.jpg"
+SPDX-FileCopyrightText = "Michael Hawke MD"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "assets/bilder/n_eeg.jpg"
+SPDX-FileCopyrightText = "Andrii Cherninskyi"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "assets/bilder/n_blut.jpg"
+SPDX-FileCopyrightText = "Keith Chambers"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = "assets/bilder/t_ptx.jpg"
+SPDX-FileCopyrightText = "Hellerhoff"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "assets/bilder/t_em.jpg"
+SPDX-FileCopyrightText = "CDC / James Gathany"
+SPDX-License-Identifier = "LicenseRef-Gemeinfrei"
+
+[[annotations]]
+path = "assets/bilder/t_malaria.jpg"
+SPDX-FileCopyrightText = "CDC / Dr. Mae Melvin"
+SPDX-License-Identifier = "LicenseRef-Gemeinfrei"
+
+[[annotations]]
+path = "assets/bilder/t_epi.jpg"
+SPDX-FileCopyrightText = "James Heilman, MD"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "assets/bilder/t_melanom.jpg"
+SPDX-FileCopyrightText = "National Cancer Institute (NCI)"
+SPDX-License-Identifier = "LicenseRef-Gemeinfrei"
+
+[[annotations]]
+path = "assets/bilder/t_colles_foto.jpg"
+SPDX-FileCopyrightText = "sylvain letuffe"
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = "assets/bilder/t_colles_roe.jpg"
+SPDX-FileCopyrightText = "Lucien Monfils"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = "assets/bilder/t_t21.jpg"
+SPDX-FileCopyrightText = "U.S. Department of Energy, Human Genome Program"
+SPDX-License-Identifier = "LicenseRef-Gemeinfrei"
+
+[[annotations]]
+path = "assets/bilder/t_ass.jpg"
+SPDX-FileCopyrightText = "Benjah-bmm27"
+SPDX-License-Identifier = "LicenseRef-Gemeinfrei"
+
+[[annotations]]
+path = "assets/bilder/t_zoster.jpg"
+SPDX-FileCopyrightText = "Fisle"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = "assets/bilder/t_auer.jpg"
+SPDX-FileCopyrightText = "VashiDonsk at English Wikipedia"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = "assets/bilder/t_dvt.jpg"
+SPDX-FileCopyrightText = "James Heilman, MD"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = "assets/bilder/t_lae_ekg.jpg"
+SPDX-FileCopyrightText = "Walter Serra, Giuseppe De Iaco, Claudio Reverberi and Tiziano Gherli"
+SPDX-License-Identifier = "CC-BY-2.0"
+
+[[annotations]]
+path = "assets/bilder/t_lae_ct.jpg"
+SPDX-FileCopyrightText = "Glitzy queen00 (Wikipedia)"
+SPDX-License-Identifier = "LicenseRef-Gemeinfrei"
+
+[[annotations]]
+path = [
+  "assets/bilder/t_addison.jpg",
+  "assets/bilder/t_addison_vgl.jpg"
+]
+SPDX-FileCopyrightText = "Petros Perros"
+SPDX-License-Identifier = "CC-BY-2.5"
+
+[[annotations]]
+path = "assets/bilder/t_hk_ekg.jpg"
+SPDX-FileCopyrightText = "Dr. Michael-Joseph F. Agbayani and Dr. Eddieson Gonzales (Manila, Philippines)"
+SPDX-License-Identifier = "CC-BY-4.0"

@@ -1,0 +1,306 @@
+LIZENZEN DER PEC-APP
+
+1. PEC-App
+
+Copyright (c) 2026 Alexander Fischer, Malik Dereli, Ali Khan
+Programmcode: MIT-Lizenz, Wortlaut unten.
+Texte, Vorlagen, Druckbögen und Testfall: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/deed.de
+
+Die PEC-App ist ein privates Projekt und kein offizielles Angebot des Paul-Ehrlich-Contests (PEC). Sie kann zur internen Vorbereitung auf den PEC und zum Austausch von Fällen zwischen den Universitäten verwendet werden.
+Die Preise der Diagnostik sind nicht offiziell vom PEC. Sie orientieren sich an der Liste „Klinische Fälle – Kosten“ von 2016. Was dort fehlt, ist geschätzt.
+
+2. Schriften
+
+PEC Sans ist eine verkleinerte und auf ein anderes Geviert gesetzte Fassung von Manrope.
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+Sie steht unter der SIL Open Font License 1.1, Wortlaut unten.
+
+3. Symbole
+
+Lucide 1.97.0, https://lucide.dev, ISC License, Wortlaut unten.
+
+4. Bilder in den Vorlagen
+
+Normal posteroanterior (PA) chest radiograph (X-ray)
+  Mikael Häggström, CC0 1.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg
+  http://creativecommons.org/publicdomain/zero/1.0/deed.en
+X-ray of normal hand by dorsoplantar projection
+  Mikael Häggström, CC0 1.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg
+  http://creativecommons.org/publicdomain/zero/1.0/deed.en
+X-ray of normal right foot by dorsoplantar projection
+  Mikael Häggström, CC0 1.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg
+  http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Computed tomography of human brain (18)
+  Universitätsklinikum Uppsala, Abteilung für Radiologie, CC0 1.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Computed_tomography_of_human_brain_(18).png
+  http://creativecommons.org/publicdomain/zero/1.0/deed.en
+High-resolution computed tomograph of a normal thorax, axial plane (50)
+  Mikael Häggström, CC0 1.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:High-resolution_computed_tomograph_of_a_normal_thorax,_axial_plane_(50).jpg
+  http://creativecommons.org/publicdomain/zero/1.0/deed.en
+CT of a normal abdomen and pelvis, axial plane 115
+  Mikael Häggström, CC0 1.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:CT_of_a_normal_abdomen_and_pelvis,_axial_plane_115.png
+  http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Normal axial T2-weighted MR image of the brain
+  Novaksean, CC BY-SA 4.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Normal_axial_T2-weighted_MR_image_of_the_brain.jpg
+  https://creativecommons.org/licenses/by-sa/4.0
+Normal ECG from a 66-year old British male subject 2019
+  Rodhullandemu, Gemeinfrei, verkleinert, zugeschnitten
+  https://commons.wikimedia.org/wiki/File:Normal_ECG_from_a_66-year_old_British_male_subject_2019.jpg
+Fundus photograph of normal right eye
+  Mikael Häggström, CC0 1.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Fundus_photograph_of_normal_right_eye.jpg
+  http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Normal Left Tympanic Membrane
+  Michael Hawke MD, CC BY-SA 4.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Normal_Left_Tympanic_Membrane.jpg
+  https://creativecommons.org/licenses/by-sa/4.0
+Human EEG with prominent alpha-rhythm
+  Andrii Cherninskyi, CC BY-SA 4.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Human_EEG_with_prominent_alpha-rhythm.png
+  https://creativecommons.org/licenses/by-sa/4.0
+Normal Adult Blood Smear
+  Keith Chambers, CC BY-SA 3.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Normal_Adult_Blood_Smear.JPG
+  https://creativecommons.org/licenses/by-sa/3.0
+Erythema migrans - erythematous rash in Lyme disease - PHIL 9875
+  CDC / James Gathany, Gemeinfrei, verkleinert
+  https://commons.wikimedia.org/wiki/File:Erythema_migrans_-_erythematous_rash_in_Lyme_disease_-_PHIL_9875.jpg
+Plasmodium falciparum 01
+  CDC / Dr. Mae Melvin, Gemeinfrei, verkleinert
+  https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_01.png
+Melanoma
+  National Cancer Institute (NCI), Gemeinfrei, verkleinert
+  https://commons.wikimedia.org/wiki/File:Melanoma.jpg
+Deep vein thrombosis of the right leg
+  James Heilman, MD, CC BY-SA 3.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Deep_vein_thrombosis_of_the_right_leg.jpg
+  https://creativecommons.org/licenses/by-sa/3.0
+Pulmonary embolism ECG
+  Walter Serra, Giuseppe De Iaco, Claudio Reverberi and Tiziano Gherli, CC BY 2.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Pulmonary_embolism_ECG.jpg
+  https://creativecommons.org/licenses/by/2.0
+SADDLE PE
+  Glitzy queen00 (Wikipedia), Gemeinfrei, verkleinert
+  https://commons.wikimedia.org/wiki/File:SADDLE_PE.JPG
+
+5. Weitere Bilder im Testfall
+
+Maessiger Spannungspneumothorax links 21M - CR pa - 001
+  Hellerhoff, CC BY-SA 4.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Maessiger_Spannungspneumothorax_links_21M_-_CR_pa_-_001.jpg
+  https://creativecommons.org/licenses/by-sa/4.0
+EpiduralHematoma
+  James Heilman, MD, CC BY-SA 4.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:EpiduralHematoma.jpg
+  https://creativecommons.org/licenses/by-sa/4.0
+Poignet Gauche suite a fracture type Pouteau Colles
+  sylvain letuffe, CC0 1.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Poignet_Gauche_suite_a_fracture_type_Pouteau_Colles.jpg
+  http://creativecommons.org/publicdomain/zero/1.0/deed.en
+Collesfracture
+  Lucien Monfils, CC BY-SA 3.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Collesfracture.jpg
+  https://creativecommons.org/licenses/by-sa/3.0
+21 trisomy - Down syndrome
+  U.S. Department of Energy, Human Genome Program, Gemeinfrei, verkleinert
+  https://commons.wikimedia.org/wiki/File:21_trisomy_-_Down_syndrome.png
+Aspirin-skeletal
+  Benjah-bmm27, Gemeinfrei, verkleinert
+  https://commons.wikimedia.org/wiki/File:Aspirin-skeletal.svg
+Herpes zoster chest
+  Fisle, CC BY-SA 3.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Herpes_zoster_chest.png
+  https://creativecommons.org/licenses/by-sa/3.0
+Auer rods
+  VashiDonsk at English Wikipedia, CC BY-SA 3.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Auer_rods.PNG
+  http://creativecommons.org/licenses/by-sa/3.0/
+A 69-Year-Old Female with Tiredness and a Persistent Tan 01
+  Petros Perros, CC BY 2.5, verkleinert, zugeschnitten
+  https://commons.wikimedia.org/wiki/File:A_69-Year-Old_Female_with_Tiredness_and_a_Persistent_Tan_01.png
+  https://creativecommons.org/licenses/by/2.5
+A 69-Year-Old Female with Tiredness and a Persistent Tan 01
+  Petros Perros, CC BY 2.5, verkleinert
+  https://commons.wikimedia.org/wiki/File:A_69-Year-Old_Female_with_Tiredness_and_a_Persistent_Tan_01.png
+  https://creativecommons.org/licenses/by/2.5
+Hyperkalemia ECG
+  Dr. Michael-Joseph F. Agbayani and Dr. Eddieson Gonzales (Manila, Philippines), CC BY 4.0, verkleinert
+  https://commons.wikimedia.org/wiki/File:Hyperkalemia_ECG.jpg
+  https://creativecommons.org/licenses/by/4.0
+
+Bilder in .pec-Dateien haben eigene Nachweise. Sie stehen in der Datei und im Editor unter „Bildnachweise“.
+
+
+PEC-APP
+
+MIT License
+
+Copyright (c) 2026 Alexander Fischer, Malik Dereli, Ali Khan
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+MANROPE
+
+Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+LUCIDE
+
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -1,0 +1,31 @@
+# SPDX-FileCopyrightText: 2026 Alexander Fischer, Malik Dereli, Ali Khan
+# SPDX-License-Identifier: CC-BY-4.0
+cff-version: 1.2.0
+message: Wenn du die PEC-App in einer Arbeit erwähnst, zitiere sie bitte so.
+type: software
+title: PEC-App
+abstract: >-
+  Offline-Trainings-App für den Paul-Ehrlich-Contest, einen Team-Wettbewerb für Medizinstudierende.
+  Eine einzige HTML-Datei für Spielleitung und Beamer, mit Editor für eigene Fälle.
+  Privates Projekt, nicht offiziell vom PEC.
+version: 1.1.2
+date-released: '2026-12-31'
+license: MIT
+keywords:
+  - medical education
+  - quiz
+  - Paul-Ehrlich-Contest
+  - offline
+# angaben:autoren
+authors:
+  - given-names: 'Alexander'
+    family-names: 'Fischer'
+  - given-names: 'Malik'
+    family-names: 'Dereli'
+  - given-names: 'Ali'
+    family-names: 'Khan'
+# /angaben
+# angaben:adressen
+repository-code: 'https://github.com/Konsensmilch/PEC-Trainer'
+url: 'https://konsensmilch.github.io/PEC-Trainer/'
+# /angaben

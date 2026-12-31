@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: 2026 Alexander Fischer, Malik Dereli, Ali Khan
+# SPDX-License-Identifier: MIT
+name: Inhalt oder Spielregel korrigieren
+description: Medizinische Angabe, Normalwert, Preis, Regel oder Text stimmt nicht
+labels: [documentation]
+body:
+  - type: input
+    id: wo
+    attributes:
+      label: Wo steht es?
+      placeholder: Klinischer Fall, Labor, Normalwert für Kalium
+    validations:
+      required: true
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist falsch, und was wäre richtig?
+    validations:
+      required: true
+  - type: textarea
+    id: quelle
+    attributes:
+      label: Quelle
+      description: Leitlinie, Lehrbuch oder Regelwerk, möglichst mit Link. Ohne Quelle können wir nichts übernehmen
+    validations:
+      required: true

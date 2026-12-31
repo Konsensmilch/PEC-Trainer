@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: 2026 Alexander Fischer, Malik Dereli, Ali Khan
+# SPDX-License-Identifier: MIT
+
+# Schlägt einmal im Monat Aktualisierungen der Werkzeuge vor. Die App selbst enthält keine Pakete.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      werkzeuge:
+        patterns: ['*']
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ['*']

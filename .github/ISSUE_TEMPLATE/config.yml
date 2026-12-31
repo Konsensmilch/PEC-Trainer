@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 Alexander Fischer, Malik Dereli, Ali Khan
+# SPDX-License-Identifier: MIT
+blank_issues_enabled: false
+# angaben:links
+contact_links:
+  - name: Anleitung
+    url: https://github.com/Konsensmilch/PEC-Trainer/blob/main/docs/Anleitung.md
+    about: App starten, Fälle öffnen, Beamer einrichten
+  - name: Sicherheitslücke
+    url: https://github.com/Konsensmilch/PEC-Trainer/security/advisories/new
+    about: Bitte vertraulich melden, nicht als öffentliches Issue
+# /angaben

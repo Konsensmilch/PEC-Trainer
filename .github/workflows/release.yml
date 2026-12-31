@@ -1,0 +1,65 @@
+# SPDX-FileCopyrightText: 2026 Alexander Fischer, Malik Dereli, Ali Khan
+# SPDX-License-Identifier: MIT
+
+# Legt zu jedem Tag wie v1.1.2 eine Version unter „Releases“ an, mit App, Testfall und Druckvorlagen.
+name: Version
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  nummer:
+    name: Nummer und Sicherung
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Passt das Tag zur App?
+        run: |
+          app="v$(node -p "require('./package.json').version")"
+          if [ "$app" != "$GITHUB_REF_NAME" ]; then
+            echo "::error::Das Tag heißt $GITHUB_REF_NAME, die App hat aber die Nummer $app."
+            exit 1
+          fi
+      - name: Liegt die App für künftige Kompatibilitätstests bereit?
+        run: node skripte/sichern.mjs --pruefen
+      - name: Gibt es Einträge in CHANGELOG.md?
+        run: node skripte/aenderungen.mjs
+
+  pruefung:
+    name: Prüfung
+    needs: nummer
+    uses: ./.github/workflows/pruefung.yml
+    with:
+      farben: hell,dunkel
+
+  anlegen:
+    name: Version anlegen
+    needs: pruefung
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Version anlegen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node skripte/aenderungen.mjs > "$RUNNER_TEMP/aenderungen.md"
+          gh release create "$GITHUB_REF_NAME" --verify-tag \
+            --title "PEC-App ${GITHUB_REF_NAME#v}" \
+            --notes-file "$RUNNER_TEMP/aenderungen.md" \
+            spielmaterial/PEC-App.html \
+            spielmaterial/faelle/PEC-Testfall.pec \
+            spielmaterial/dokumente/*.pdf

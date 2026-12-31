@@ -1,0 +1,134 @@
+{
+  "n_thorax": {
+    "w": 874,
+    "h": 1000,
+    "title": "Normal posteroanterior (PA) chest radiograph (X-ray)",
+    "author": "Mikael Häggström",
+    "license": "CC0 1.0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Normal_posteroanterior_(PA)_chest_radiograph_(X-ray).jpg",
+    "changes": "verkleinert",
+    "size": 58680
+  },
+  "n_hand": {
+    "w": 669,
+    "h": 950,
+    "title": "X-ray of normal hand by dorsoplantar projection",
+    "author": "Mikael Häggström",
+    "license": "CC0 1.0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_hand_by_dorsoplantar_projection.jpg",
+    "changes": "verkleinert",
+    "size": 34174
+  },
+  "n_fuss": {
+    "w": 415,
+    "h": 950,
+    "title": "X-ray of normal right foot by dorsoplantar projection",
+    "author": "Mikael Häggström",
+    "license": "CC0 1.0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:X-ray_of_normal_right_foot_by_dorsoplantar_projection.jpg",
+    "changes": "verkleinert",
+    "size": 34852
+  },
+  "n_cct": {
+    "w": 512,
+    "h": 512,
+    "title": "Computed tomography of human brain (18)",
+    "author": "Universitätsklinikum Uppsala, Abteilung für Radiologie",
+    "license": "CC0 1.0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Computed_tomography_of_human_brain_(18).png",
+    "changes": "verkleinert",
+    "size": 32054
+  },
+  "n_ctthorax": {
+    "w": 1100,
+    "h": 782,
+    "title": "High-resolution computed tomograph of a normal thorax, axial plane (50)",
+    "author": "Mikael Häggström",
+    "license": "CC0 1.0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:High-resolution_computed_tomograph_of_a_normal_thorax,_axial_plane_(50).jpg",
+    "changes": "verkleinert",
+    "size": 88561
+  },
+  "n_ctabdomen": {
+    "w": 786,
+    "h": 346,
+    "title": "CT of a normal abdomen and pelvis, axial plane 115",
+    "author": "Mikael Häggström",
+    "license": "CC0 1.0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:CT_of_a_normal_abdomen_and_pelvis,_axial_plane_115.png",
+    "changes": "verkleinert",
+    "size": 36795
+  },
+  "n_mrtkopf": {
+    "w": 359,
+    "h": 449,
+    "title": "Normal axial T2-weighted MR image of the brain",
+    "author": "Novaksean",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Normal_axial_T2-weighted_MR_image_of_the_brain.jpg",
+    "changes": "verkleinert",
+    "size": 22614
+  },
+  "n_ekg": {
+    "w": 1280,
+    "h": 604,
+    "title": "Normal ECG from a 66-year old British male subject 2019",
+    "author": "Rodhullandemu",
+    "license": "Gemeinfrei",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Normal_ECG_from_a_66-year_old_British_male_subject_2019.jpg",
+    "changes": "verkleinert, zugeschnitten",
+    "size": 194062
+  },
+  "n_fundus": {
+    "w": 850,
+    "h": 850,
+    "title": "Fundus photograph of normal right eye",
+    "author": "Mikael Häggström",
+    "license": "CC0 1.0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Fundus_photograph_of_normal_right_eye.jpg",
+    "changes": "verkleinert",
+    "size": 44174
+  },
+  "n_ohr": {
+    "w": 850,
+    "h": 843,
+    "title": "Normal Left Tympanic Membrane",
+    "author": "Michael Hawke MD",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Normal_Left_Tympanic_Membrane.jpg",
+    "changes": "verkleinert",
+    "size": 41642
+  },
+  "n_eeg": {
+    "w": 1280,
+    "h": 558,
+    "title": "Human EEG with prominent alpha-rhythm",
+    "author": "Andrii Cherninskyi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Human_EEG_with_prominent_alpha-rhythm.png",
+    "changes": "verkleinert",
+    "size": 117136
+  },
+  "n_blut": {
+    "w": 1000,
+    "h": 750,
+    "title": "Normal Adult Blood Smear",
+    "author": "Keith Chambers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Normal_Adult_Blood_Smear.JPG",
+    "changes": "verkleinert",
+    "size": 101429
+  }
+}

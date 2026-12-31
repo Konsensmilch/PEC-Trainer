@@ -1,0 +1,189 @@
+{
+  "t_ptx": {
+    "w": 1012,
+    "h": 1300,
+    "title": "Maessiger Spannungspneumothorax links 21M - CR pa - 001",
+    "author": "Hellerhoff",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maessiger_Spannungspneumothorax_links_21M_-_CR_pa_-_001.jpg",
+    "changes": "verkleinert",
+    "size": 124513
+  },
+  "t_em": {
+    "w": 1105,
+    "h": 1300,
+    "title": "Erythema migrans - erythematous rash in Lyme disease - PHIL 9875",
+    "author": "CDC / James Gathany",
+    "license": "Gemeinfrei",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Erythema_migrans_-_erythematous_rash_in_Lyme_disease_-_PHIL_9875.jpg",
+    "changes": "verkleinert",
+    "size": 245896
+  },
+  "t_malaria": {
+    "w": 710,
+    "h": 476,
+    "title": "Plasmodium falciparum 01",
+    "author": "CDC / Dr. Mae Melvin",
+    "license": "Gemeinfrei",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_01.png",
+    "changes": "verkleinert",
+    "size": 48074
+  },
+  "t_epi": {
+    "w": 784,
+    "h": 963,
+    "title": "EpiduralHematoma",
+    "author": "James Heilman, MD",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:EpiduralHematoma.jpg",
+    "changes": "verkleinert",
+    "size": 91630
+  },
+  "t_melanom": {
+    "w": 1280,
+    "h": 891,
+    "title": "Melanoma",
+    "author": "National Cancer Institute (NCI)",
+    "license": "Gemeinfrei",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Melanoma.jpg",
+    "changes": "verkleinert",
+    "size": 279022
+  },
+  "t_colles_foto": {
+    "w": 1280,
+    "h": 964,
+    "title": "Poignet Gauche suite a fracture type Pouteau Colles",
+    "author": "sylvain letuffe",
+    "license": "CC0 1.0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Poignet_Gauche_suite_a_fracture_type_Pouteau_Colles.jpg",
+    "changes": "verkleinert",
+    "size": 212719
+  },
+  "t_colles_roe": {
+    "w": 1177,
+    "h": 1300,
+    "title": "Collesfracture",
+    "author": "Lucien Monfils",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Collesfracture.jpg",
+    "changes": "verkleinert",
+    "size": 256082
+  },
+  "t_t21": {
+    "w": 718,
+    "h": 444,
+    "title": "21 trisomy - Down syndrome",
+    "author": "U.S. Department of Energy, Human Genome Program",
+    "license": "Gemeinfrei",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:21_trisomy_-_Down_syndrome.png",
+    "changes": "verkleinert",
+    "size": 41828
+  },
+  "t_ass": {
+    "w": 1084,
+    "h": 900,
+    "title": "Aspirin-skeletal",
+    "author": "Benjah-bmm27",
+    "license": "Gemeinfrei",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Aspirin-skeletal.svg",
+    "changes": "verkleinert",
+    "size": 50172
+  },
+  "t_zoster": {
+    "w": 1280,
+    "h": 805,
+    "title": "Herpes zoster chest",
+    "author": "Fisle",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Herpes_zoster_chest.png",
+    "changes": "verkleinert",
+    "size": 185569
+  },
+  "t_auer": {
+    "w": 1182,
+    "h": 1100,
+    "title": "Auer rods",
+    "author": "VashiDonsk at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Auer_rods.PNG",
+    "changes": "verkleinert",
+    "size": 116084
+  },
+  "t_dvt": {
+    "w": 876,
+    "h": 1400,
+    "title": "Deep vein thrombosis of the right leg",
+    "author": "James Heilman, MD",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Deep_vein_thrombosis_of_the_right_leg.jpg",
+    "changes": "verkleinert",
+    "size": 107188
+  },
+  "t_lae_ekg": {
+    "w": 922,
+    "h": 670,
+    "title": "Pulmonary embolism ECG",
+    "author": "Walter Serra, Giuseppe De Iaco, Claudio Reverberi and Tiziano Gherli",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pulmonary_embolism_ECG.jpg",
+    "changes": "verkleinert",
+    "size": 103767
+  },
+  "t_lae_ct": {
+    "w": 1053,
+    "h": 876,
+    "title": "SADDLE PE",
+    "author": "Glitzy queen00 (Wikipedia)",
+    "license": "Gemeinfrei",
+    "licenseUrl": "",
+    "source": "https://commons.wikimedia.org/wiki/File:SADDLE_PE.JPG",
+    "changes": "verkleinert",
+    "size": 100459
+  },
+  "t_addison": {
+    "w": 616,
+    "h": 869,
+    "title": "A 69-Year-Old Female with Tiredness and a Persistent Tan 01",
+    "author": "Petros Perros",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:A_69-Year-Old_Female_with_Tiredness_and_a_Persistent_Tan_01.png",
+    "changes": "verkleinert, zugeschnitten",
+    "size": 81926
+  },
+  "t_addison_vgl": {
+    "w": 1280,
+    "h": 869,
+    "title": "A 69-Year-Old Female with Tiredness and a Persistent Tan 01",
+    "author": "Petros Perros",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:A_69-Year-Old_Female_with_Tiredness_and_a_Persistent_Tan_01.png",
+    "changes": "verkleinert",
+    "size": 127297
+  },
+  "t_hk_ekg": {
+    "w": 1158,
+    "h": 893,
+    "title": "Hyperkalemia ECG",
+    "author": "Dr. Michael-Joseph F. Agbayani and Dr. Eddieson Gonzales (Manila, Philippines)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hyperkalemia_ECG.jpg",
+    "changes": "verkleinert",
+    "size": 238767
+  }
+}

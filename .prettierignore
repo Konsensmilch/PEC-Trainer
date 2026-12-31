@@ -1,0 +1,10 @@
+# Erzeugte Dateien und Dateien, die Byte für Byte bleiben müssen
+spielmaterial
+dist
+_site
+test-ergebnisse
+test/versionen
+assets/fonts/pdf.json
+package-lock.json
+projekt.json
+LIZENZEN.txt

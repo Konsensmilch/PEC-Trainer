@@ -1,0 +1,70 @@
+# SPDX-FileCopyrightText: 2026 Alexander Fischer, Malik Dereli, Ali Khan
+# SPDX-License-Identifier: MIT
+
+# Prüft jede Änderung: App aktuell, Code einheitlich formatiert, Lizenzen vollständig, Tests in drei Browsern.
+name: Prüfung
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+    inputs:
+      farben:
+        description: Darstellungen für die Tests
+        type: string
+        default: hell
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pruefung-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  code:
+    name: App, Code und Lizenzen
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: App aktuell, Angaben vollständig, Code formatiert?
+        run: npm run pruefen
+      - name: Hat jede Datei Urheber und Lizenz?
+        uses: fsfe/reuse-action@v6
+
+  tests:
+    name: Tests in ${{ matrix.browser }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Browser installieren
+        run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Tests
+        env:
+          FARBEN: ${{ inputs.farben || 'hell' }}
+        run: npm test -- --browser ${{ matrix.browser }} --farben "$FARBEN"
+      - name: Protokolle und Bildschirmfotos aufheben
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-ergebnisse-${{ matrix.browser }}
+          path: test-ergebnisse
+          retention-days: 14

@@ -1,0 +1,49 @@
+{
+  "name": "pec-app",
+  "version": "1.1.2",
+  "private": true,
+  "description": "Trainings-App für den Paul-Ehrlich-Contest: eine einzige HTML-Datei, komplett offline, mit Beamer-Fenster und eigenen Fällen",
+  "keywords": [
+    "paul-ehrlich-contest",
+    "pec",
+    "medizin",
+    "medizinstudium",
+    "quiz",
+    "offline",
+    "single-file"
+  ],
+  "license": "MIT",
+  "author": "Alexander Fischer",
+  "contributors": [
+    "Malik Dereli",
+    "Ali Khan"
+  ],
+  "homepage": "https://konsensmilch.github.io/PEC-Trainer/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Konsensmilch/PEC-Trainer.git"
+  },
+  "bugs": "https://github.com/Konsensmilch/PEC-Trainer/issues",
+  "type": "module",
+  "engines": {
+    "node": ">=20.15"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "pruefen": "node build.mjs --pruefen && node skripte/angaben.mjs --pruefen && prettier --check .",
+    "format": "prettier --write .",
+    "test": "node test/alle.mjs",
+    "test:alle": "node test/alle.mjs --browser chromium,firefox,webkit --farben hell,dunkel",
+    "testfall": "node skripte/testfall.mjs",
+    "dokumente": "node skripte/dokumente.mjs",
+    "sichern": "node skripte/sichern.mjs",
+    "bilder": "node skripte/bilder.mjs",
+    "angaben": "node skripte/angaben.mjs",
+    "seite": "node skripte/seite.mjs",
+    "ansehen": "node skripte/server.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1",
+    "prettier": "3.10.3"
+  }
+}
