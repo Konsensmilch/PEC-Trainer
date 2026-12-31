@@ -43,7 +43,7 @@
     "ansehen": "node skripte/server.mjs"
   },
   "devDependencies": {
-    "playwright": "1.65.1",
+    "playwright": "1.66.1",
     "prettier": "3.10.3"
   }
 }
